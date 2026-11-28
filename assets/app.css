@@ -175,11 +175,11 @@
         animation: cloudMove linear infinite;
         will-change: transform;
       }
-      .cloud.c1 { top: 0%;   width: 54%; height: 130px; opacity: .5;  animation-duration: 105s; animation-delay: -38s; }
-      .cloud.c2 { top: 6%;   width: 38%; height: 92px;  opacity: .38; animation-duration: 145s; animation-delay: -95s; filter: blur(10px); }
-      .cloud.c3 { top: 12%;  width: 66%; height: 150px; opacity: .42; animation-duration: 82s;  animation-delay: -60s; }
-      .cloud.c4 { top: 3%;   width: 30%; height: 74px;  opacity: .55; animation-duration: 175s; animation-delay: -140s; filter: blur(5px); }
-      .cloud.c5 { top: 17%;  width: 46%; height: 104px; opacity: .3;  animation-duration: 120s; animation-delay: -15s; filter: blur(12px); }
+      .cloud.c1 { top: 0%;   width: 54%; height: 130px; opacity: .62;  animation-duration: 45s; animation-delay: -16s; }
+      .cloud.c2 { top: 6%;   width: 38%; height: 92px;  opacity: .50; animation-duration: 60s; animation-delay: -39s; filter: blur(10px); }
+      .cloud.c3 { top: 12%;  width: 66%; height: 150px; opacity: .54; animation-duration: 38s;  animation-delay: -28s; }
+      .cloud.c4 { top: 3%;   width: 30%; height: 74px;  opacity: .67; animation-duration: 70s; animation-delay: -56s; filter: blur(5px); }
+      .cloud.c5 { top: 17%;  width: 46%; height: 104px; opacity: .42;  animation-duration: 52s; animation-delay: -7s; filter: blur(12px); }
       @keyframes cloudMove {
         from { transform: translateX(-60vw); }
         to { transform: translateX(118vw); }
