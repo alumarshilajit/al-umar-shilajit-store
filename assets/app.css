@@ -705,3 +705,20 @@
       @media (prefers-color-scheme: dark) { .rate-table td b { color: var(--gold-bright); } }
       .table-scroll { overflow-x: auto; border-radius: var(--radius); margin-bottom: 18px; }
     
+      /* ── Blessed Friday Sale banner ── */
+      .sale-banner {
+        background: linear-gradient(90deg, #b98f16, var(--gold-bright) 30%, #dcbc5e 55%, var(--gold-bright) 80%, #b98f16);
+      }
+      .sale-banner a {
+        display: flex; align-items: center; justify-content: center; gap: 12px; flex-wrap: wrap;
+        padding: 10px 16px; color: var(--green-deep); text-decoration: none;
+        font-weight: 900; font-size: .92rem; letter-spacing: .12em; text-transform: uppercase; text-align: center;
+      }
+      .sale-banner a:hover { color: #000; }
+      .sale-banner .sale-banner-cta {
+        background: var(--green-deep); color: #f3ecd7; border-radius: 999px;
+        padding: 3px 14px; font-size: .78rem; letter-spacing: .08em; white-space: nowrap;
+      }
+      @media (max-width: 640px) {
+        .sale-banner a { font-size: .8rem; gap: 8px; padding: 8px 12px; }
+      }
